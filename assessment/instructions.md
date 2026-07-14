@@ -47,7 +47,7 @@ npx hardhat test
 
 On an unimplemented stub, **all tests should fail**. When your `WorldCupBetting.sol` is correct, **all tests should pass**.
 
-You may read **`test/WorldCupBetting.assessment.test.ts`** to see what is expected (scenarios A through I).
+You may read **`test/WorldCupBetting.test.ts`** to see what is expected (scenarios A through I).
 
 ---
 
@@ -87,7 +87,7 @@ Revert messages the tests assert include, among others: `Too early`, `Only arbit
 
 ## Before you submit
 
-- [ ] `npx hardhat test test/WorldCupBetting.assessment.test.ts` passes with your `WorldCupBetting.sol`.
+- [ ] `npx hardhat test test/WorldCupBetting.test.ts` passes with your `WorldCupBetting.sol`.
 - [ ] You can explain how fees work in **Scenario B** and how ownership moves in **Scenario G**.
 
 Good luck.
